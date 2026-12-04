@@ -34,6 +34,7 @@ import { Route as PitchingVelocityByAgeRouteImport } from './routes/pitching-vel
 import { Route as ResetPasswordRouteImport } from './routes/reset-password'
 import { Route as SearchRouteImport } from './routes/search'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
+import { Route as SitewatchRouteImport } from './routes/sitewatch'
 import { Route as TeamsRouteImport } from './routes/teams'
 import { Route as AuthenticatedChartsRouteImport } from './routes/_authenticated/charts'
 import { Route as AuthenticatedCoachRouteImport } from './routes/_authenticated/coach'
@@ -182,6 +183,11 @@ const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
   path: '/sitemap.xml',
   getParentRoute: () => rootRouteImport,
 } as any)
+const SitewatchRoute = SitewatchRouteImport.update({
+  id: '/sitewatch',
+  path: '/sitewatch',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const TeamsRoute = TeamsRouteImport.update({
   id: '/teams',
   path: '/teams',
@@ -300,6 +306,7 @@ export interface FileRoutesByFullPath {
   '/reset-password': typeof ResetPasswordRoute
   '/search': typeof SearchRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
+  '/sitewatch': typeof SitewatchRoute
   '/teams': typeof TeamsRoute
   '/charts': typeof AuthenticatedChartsRoute
   '/coach': typeof AuthenticatedCoachRoute
@@ -344,6 +351,7 @@ export interface FileRoutesByTo {
   '/reset-password': typeof ResetPasswordRoute
   '/search': typeof SearchRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
+  '/sitewatch': typeof SitewatchRoute
   '/teams': typeof TeamsRoute
   '/charts': typeof AuthenticatedChartsRoute
   '/coach': typeof AuthenticatedCoachRoute
@@ -390,6 +398,7 @@ export interface FileRoutesById {
   '/reset-password': typeof ResetPasswordRoute
   '/search': typeof SearchRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
+  '/sitewatch': typeof SitewatchRoute
   '/teams': typeof TeamsRoute
   '/_authenticated/charts': typeof AuthenticatedChartsRoute
   '/_authenticated/coach': typeof AuthenticatedCoachRoute
@@ -436,6 +445,7 @@ export interface FileRouteTypes {
     | '/reset-password'
     | '/search'
     | '/sitemap.xml'
+    | '/sitewatch'
     | '/teams'
     | '/charts'
     | '/coach'
@@ -480,6 +490,7 @@ export interface FileRouteTypes {
     | '/reset-password'
     | '/search'
     | '/sitemap.xml'
+    | '/sitewatch'
     | '/teams'
     | '/charts'
     | '/coach'
@@ -525,6 +536,7 @@ export interface FileRouteTypes {
     | '/reset-password'
     | '/search'
     | '/sitemap.xml'
+    | '/sitewatch'
     | '/teams'
     | '/_authenticated/charts'
     | '/_authenticated/coach'
@@ -571,6 +583,7 @@ export interface RootRouteChildren {
   ResetPasswordRoute: typeof ResetPasswordRoute
   SearchRoute: typeof SearchRoute
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
+  SitewatchRoute: typeof SitewatchRoute
   TeamsRoute: typeof TeamsRoute
   AveragePitchingVelocityAgeRoute: typeof AveragePitchingVelocityAgeRoute
   CalculatorsSlugRoute: typeof CalculatorsSlugRoute
@@ -754,6 +767,13 @@ declare module '@tanstack/react-router' {
       path: '/sitemap.xml'
       fullPath: '/sitemap.xml'
       preLoaderRoute: typeof SitemapDotxmlRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sitewatch': {
+      id: '/sitewatch'
+      path: '/sitewatch'
+      fullPath: '/sitewatch'
+      preLoaderRoute: typeof SitewatchRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/teams': {
@@ -944,6 +964,7 @@ const rootRouteChildren: RootRouteChildren = {
   ResetPasswordRoute: ResetPasswordRoute,
   SearchRoute: SearchRoute,
   SitemapDotxmlRoute: SitemapDotxmlRoute,
+  SitewatchRoute: SitewatchRoute,
   TeamsRoute: TeamsRoute,
   AveragePitchingVelocityAgeRoute: AveragePitchingVelocityAgeRoute,
   CalculatorsSlugRoute: CalculatorsSlugRoute,

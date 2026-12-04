@@ -130,3 +130,27 @@
 @utility bg-gradient-field   { background-image: var(--gradient-field); }
 @utility shadow-card         { box-shadow: var(--shadow-card); }
 @utility shadow-glow         { box-shadow: var(--shadow-glow); }
+
+/* SiteWatch is scoped so the baseball site's theme is unchanged. */
+.sitewatch-theme {
+  --background: oklch(0.145 0.028 258);
+  --foreground: oklch(0.97 0.006 250);
+  --card: oklch(0.185 0.032 258);
+  --card-foreground: var(--foreground);
+  --primary: oklch(0.64 0.2 254);
+  --primary-foreground: oklch(0.99 0 0);
+  --secondary: oklch(0.23 0.038 258);
+  --secondary-foreground: var(--foreground);
+  --muted: var(--secondary);
+  --muted-foreground: oklch(0.7 0.025 252);
+  --accent: oklch(0.27 0.055 255);
+  --accent-foreground: var(--foreground);
+  --border: oklch(0.3 0.035 258);
+  --input: var(--border);
+  --ring: var(--primary);
+  --success: oklch(0.76 0.16 163);
+  --warning: oklch(0.83 0.15 85);
+  --destructive: oklch(0.73 0.18 25);
+  letter-spacing: 0;
+  color-scheme: dark;
+}

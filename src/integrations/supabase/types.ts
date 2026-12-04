@@ -378,6 +378,25 @@ export type Database = {
         }
         Relationships: []
       }
+      sitewatch_scan_limits: {
+        Row: {
+          scan_count: number
+          user_id: string
+          window_started_at: string
+        }
+        ComputedFields: never
+        Insert: {
+          scan_count?: number
+          user_id: string
+          window_started_at?: string
+        }
+        Update: {
+          scan_count?: number
+          user_id?: string
+          window_started_at?: string
+        }
+        Relationships: []
+      }
       team_announcements: {
         Row: {
           author_id: string
@@ -690,6 +709,10 @@ export type Database = {
     Functions: {
       can_view_metrics: {
         Args: { _owner: string; _viewer: string }
+        Returns: boolean
+      }
+      consume_sitewatch_scan: {
+        Args: Record<PropertyKey, never>
         Returns: boolean
       }
       has_role: {

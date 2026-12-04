@@ -15,6 +15,13 @@
       "when": 1791778222509,
       "tag": "0001_create_teams_goals_metrics",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1796359105572,
+      "tag": "0002_sitewatch_scan_limits",
+      "breakpoints": true
     }
   ]
 }

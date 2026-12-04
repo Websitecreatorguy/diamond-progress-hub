@@ -116,6 +116,9 @@ function Hero() {
             >
               <Link to="/features">See features</Link>
             </Button>
+            <Button asChild size="lg" className="bg-primary-glow text-primary-foreground hover:bg-primary-glow/90">
+              <Link to="/sitewatch"><Activity className="h-4 w-4" /> SiteWatch</Link>
+            </Button>
           </div>
           <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-2 text-xs uppercase tracking-widest text-white/70">
             <span className="inline-flex items-center gap-1.5"><CheckCircle2 className="h-3.5 w-3.5" /> Free to start</span>

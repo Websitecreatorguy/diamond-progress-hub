@@ -23,6 +23,7 @@ export type Database = {
           title: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           detail?: string | null
@@ -55,6 +56,7 @@ export type Database = {
           team_id: string
           weekly_focus: string | null
         }
+        ComputedFields: never
         Insert: {
           area_to_improve?: string | null
           coach_id: string
@@ -108,6 +110,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           completed?: boolean
           completed_at?: string | null
@@ -158,6 +161,7 @@ export type Database = {
           user_id: string
           weight_lb: number | null
         }
+        ComputedFields: never
         Insert: {
           bat_speed_mph?: number | null
           created_at?: string
@@ -203,6 +207,7 @@ export type Database = {
           value: number
           video_url: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -240,6 +245,7 @@ export type Database = {
           user_id: string
           value: number
         }
+        ComputedFields: never
         Insert: {
           achieved_on?: string
           created_at?: string
@@ -285,6 +291,7 @@ export type Database = {
           updated_at: string
           weight_lb: number | null
         }
+        ComputedFields: never
         Insert: {
           account_type?: string
           age?: number | null
@@ -344,6 +351,7 @@ export type Database = {
           needs: string | null
           phone: string | null
         }
+        ComputedFields: never
         Insert: {
           business_name?: string | null
           business_type?: string | null
@@ -379,6 +387,7 @@ export type Database = {
           team_id: string
           title: string
         }
+        ComputedFields: never
         Insert: {
           author_id: string
           body: string
@@ -415,6 +424,7 @@ export type Database = {
           team_id: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -453,6 +463,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -491,6 +502,7 @@ export type Database = {
           team_role: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -533,6 +545,7 @@ export type Database = {
           season: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           age_group?: string | null
           comparisons_visible?: boolean
@@ -568,6 +581,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -595,6 +609,7 @@ export type Database = {
           title: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           category: string
           completed?: boolean
@@ -636,6 +651,7 @@ export type Database = {
           team_id: string | null
           weekly_focus: string | null
         }
+        ComputedFields: never
         Insert: {
           area_to_improve?: string | null
           coach_id?: string | null

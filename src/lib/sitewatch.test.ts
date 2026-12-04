@@ -1,4 +1,5 @@
 import { describe, expect, it, vi } from "vitest";
+import { readFileSync } from "node:fs";
 import { APPROVED_ORIGINS, isPublicAddress, SCANS_PER_MINUTE, SCAN_TIMEOUT_MS, validateScanUrl } from "./sitewatch";
 import { performWebsiteScan } from "./sitewatch.server";
 
@@ -59,5 +60,13 @@ describe("SiteWatch real-response processing", () => {
       expect(SCAN_TIMEOUT_MS).toBe(10_000);
     } finally { vi.useRealTimers(); }
   });
-  it("defines the approved five-per-minute quota", () => { expect(SCANS_PER_MINUTE).toBe(5); });
+  it("enforces the approved five-per-minute quota atomically in the database", () => {
+    expect(SCANS_PER_MINUTE).toBe(5);
+    const migration = readFileSync(new URL("../../drizzle/migrations/0002_sitewatch_scan_limits.sql", import.meta.url), "utf8");
+    expect(migration).toContain("ON CONFLICT (user_id) DO UPDATE");
+    expect(migration).toContain("OR limits.scan_count < 5");
+    expect(migration).toContain("now() - interval '1 minute'");
+    expect(migration).toContain("REVOKE ALL ON FUNCTION public.consume_sitewatch_scan() FROM PUBLIC, anon");
+    expect(migration).toContain("VALUES (auth.uid(), now(), 1)");
+  });
 });

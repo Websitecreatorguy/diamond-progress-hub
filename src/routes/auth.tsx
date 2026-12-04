@@ -13,6 +13,10 @@ export const Route = createFileRoute("/auth")({
   head: () => ({
     meta: [
       { title: "Sign in — Diamond Development" },
+      { property: "og:title", content: "Sign in \u2014 Diamond Development" },
+      { property: "og:description", content: "Sign in to Diamond Development to track your baseball training, metrics, and progress." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
       {
         name: "description",
         content:

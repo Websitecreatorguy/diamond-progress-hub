@@ -36,6 +36,11 @@ export const Route = createFileRoute("/_authenticated/dashboard")({
   head: () => ({
     meta: [
       { title: "Player Dashboard — Diamond Development" },
+      { name: "description", content: "Review your baseball metrics, goals, training, and progress in your Diamond Development dashboard." },
+      { property: "og:title", content: "Player Dashboard \u2014 Diamond Development" },
+      { property: "og:description", content: "Review your baseball metrics, goals, training, and progress in your Diamond Development dashboard." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
       { name: "robots", content: "noindex, nofollow" },
     ],
   }),

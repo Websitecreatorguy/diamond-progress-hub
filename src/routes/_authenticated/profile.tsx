@@ -11,7 +11,12 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@
 import { toast } from "sonner";
 
 export const Route = createFileRoute("/_authenticated/profile")({
-  head: () => ({ meta: [{ title: "Profile — Diamond Development" }] }),
+  head: () => ({ meta: [{ title: "Profile — Diamond Development" },
+      { name: "description", content: "Manage your player profile and baseball development details with Diamond Development." },
+      { property: "og:title", content: "Profile \u2014 Diamond Development" },
+      { property: "og:description", content: "Manage your player profile and baseball development details with Diamond Development." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" }] }),
   component: Profile,
 });
 

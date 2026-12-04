@@ -28,7 +28,12 @@ import { RoutineLibrary } from "@/components/routine-library";
 import { toast } from "sonner";
 
 export const Route = createFileRoute("/_authenticated/training")({
-  head: () => ({ meta: [{ title: "Training Plan — Diamond Development" }] }),
+  head: () => ({ meta: [{ title: "Training Plan — Diamond Development" },
+      { name: "description", content: "Plan and complete your personalized baseball workouts with Diamond Development." },
+      { property: "og:title", content: "Training Plan \u2014 Diamond Development" },
+      { property: "og:description", content: "Plan and complete your personalized baseball workouts with Diamond Development." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" }] }),
   component: Training,
 });
 

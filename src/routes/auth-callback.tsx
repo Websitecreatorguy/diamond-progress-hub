@@ -7,6 +7,11 @@ export const Route = createFileRoute("/auth-callback")({
   head: () => ({
     meta: [
       { title: "Signing you in — Diamond Development" },
+      { name: "description", content: "Finish signing in to your Diamond Development account." },
+      { property: "og:title", content: "Signing you in \u2014 Diamond Development" },
+      { property: "og:description", content: "Finish signing in to your Diamond Development account." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
       { name: "robots", content: "noindex" },
     ],
   }),

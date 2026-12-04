@@ -12,6 +12,11 @@ export const Route = createFileRoute("/reset-password")({
   head: () => ({
     meta: [
       { title: "Reset password — Diamond Development" },
+      { name: "description", content: "Reset your Diamond Development account password securely." },
+      { property: "og:title", content: "Reset password \u2014 Diamond Development" },
+      { property: "og:description", content: "Reset your Diamond Development account password securely." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
       { name: "robots", content: "noindex" },
     ],
   }),

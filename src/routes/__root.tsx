@@ -94,8 +94,6 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "twitter:title", content: "Diamond Development — The Baseball Development Platform" },
       { property: "og:description", content: "Track exit velocity, pitch velocity, bat speed, and every metric that matters. Diamond Development is the training and analytics platform built for baseball players, coaches, and parents." },
       { name: "twitter:description", content: "Track exit velocity, pitch velocity, bat speed, and every metric that matters. Diamond Development is the training and analytics platform built for baseball players, coaches, and parents." },
-      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/45b7a663-d95a-4b39-8874-355763725d9a/id-preview-74942e10--65ddbd33-feba-4734-9f9a-08ce128da296.lovable.app-1785297789870.png" },
-      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/45b7a663-d95a-4b39-8874-355763725d9a/id-preview-74942e10--65ddbd33-feba-4734-9f9a-08ce128da296.lovable.app-1785297789870.png" },
     ],
     links: [
       { rel: "stylesheet", href: appCss },

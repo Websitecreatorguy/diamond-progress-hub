@@ -17,6 +17,11 @@ export const Route = createFileRoute("/_authenticated/coach")({
   head: () => ({
     meta: [
       { title: "Coach Dashboard — Diamond Development" },
+      { name: "description", content: "Manage your baseball roster, team announcements, and player requests with Diamond Development." },
+      { property: "og:title", content: "Coach Dashboard \u2014 Diamond Development" },
+      { property: "og:description", content: "Manage your baseball roster, team announcements, and player requests with Diamond Development." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
       { name: "robots", content: "noindex, nofollow" },
     ],
   }),

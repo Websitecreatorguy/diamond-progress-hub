@@ -15,6 +15,11 @@ export const Route = createFileRoute("/_authenticated/team-comparison")({
   head: () => ({
     meta: [
       { title: "Team Comparison — Diamond Development" },
+      { name: "description", content: "Compare performance results across your baseball team with Diamond Development." },
+      { property: "og:title", content: "Team Comparison \u2014 Diamond Development" },
+      { property: "og:description", content: "Compare performance results across your baseball team with Diamond Development." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
       { name: "robots", content: "noindex, nofollow" },
     ],
   }),

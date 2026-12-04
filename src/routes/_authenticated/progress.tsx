@@ -13,7 +13,12 @@ import { toast } from "sonner";
 import { prCelebration } from "@/lib/encouragement";
 
 export const Route = createFileRoute("/_authenticated/progress")({
-  head: () => ({ meta: [{ title: "Progress Check — Diamond Development" }] }),
+  head: () => ({ meta: [{ title: "Progress Check — Diamond Development" },
+      { name: "description", content: "Record a baseball progress check and compare your measurements with Diamond Development." },
+      { property: "og:title", content: "Progress Check \u2014 Diamond Development" },
+      { property: "og:description", content: "Record a baseball progress check and compare your measurements with Diamond Development." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" }] }),
   component: ProgressCheck,
 });
 

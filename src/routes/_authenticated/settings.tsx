@@ -17,6 +17,11 @@ export const Route = createFileRoute("/_authenticated/settings")({
   head: () => ({
     meta: [
       { title: "Settings — Diamond Development" },
+      { name: "description", content: "Manage your Diamond Development account preferences and player privacy settings." },
+      { property: "og:title", content: "Settings \u2014 Diamond Development" },
+      { property: "og:description", content: "Manage your Diamond Development account preferences and player privacy settings." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
       { name: "robots", content: "noindex, nofollow" },
     ],
   }),

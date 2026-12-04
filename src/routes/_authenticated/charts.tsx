@@ -15,7 +15,12 @@ import {
 import { format } from "date-fns";
 
 export const Route = createFileRoute("/_authenticated/charts")({
-  head: () => ({ meta: [{ title: "Progress Charts — Diamond Development" }] }),
+  head: () => ({ meta: [{ title: "Progress Charts — Diamond Development" },
+      { name: "description", content: "View your baseball performance and growth trends with Diamond Development progress charts." },
+      { property: "og:title", content: "Progress Charts \u2014 Diamond Development" },
+      { property: "og:description", content: "View your baseball performance and growth trends with Diamond Development progress charts." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" }] }),
   component: Charts,
 });
 

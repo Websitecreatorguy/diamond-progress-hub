@@ -19,6 +19,11 @@ export const Route = createFileRoute("/_authenticated/metrics")({
   head: () => ({
     meta: [
       { title: "My Metrics — Diamond Development" },
+      { name: "description", content: "Log and review your baseball performance results with Diamond Development." },
+      { property: "og:title", content: "My Metrics \u2014 Diamond Development" },
+      { property: "og:description", content: "Log and review your baseball performance results with Diamond Development." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
       { name: "robots", content: "noindex, nofollow" },
     ],
   }),

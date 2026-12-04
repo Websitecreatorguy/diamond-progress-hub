@@ -14,6 +14,11 @@ export const Route = createFileRoute("/_authenticated/records")({
   head: () => ({
     meta: [
       { title: "Personal Records — Diamond Development" },
+      { name: "description", content: "Celebrate your personal best baseball results with Diamond Development." },
+      { property: "og:title", content: "Personal Records \u2014 Diamond Development" },
+      { property: "og:description", content: "Celebrate your personal best baseball results with Diamond Development." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
       { name: "robots", content: "noindex, nofollow" },
     ],
   }),

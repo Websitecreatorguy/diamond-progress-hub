@@ -63,12 +63,12 @@ function HomePage() {
       <Hero />
       
 <div className="flex justify-center py-6">
-  <a
-    href="/arcade/"
-    className="rounded-xl bg-blue-600 px-8 py-4 text-lg font-bold text-white shadow-lg transition hover:scale-105 hover:bg-blue-700"
+  <Link
+    to="/arcade"
+    className="rounded-xl bg-primary px-8 py-4 text-lg font-bold text-primary-foreground shadow-lg transition hover:scale-105 hover:opacity-90"
   >
     🎮 Play Games
-  </a>
+  </Link>
 </div>
 
       <AdBanner slot="6013830221" className="mx-auto max-w-6xl px-4 py-6 sm:px-6" />

@@ -81,14 +81,14 @@ export function AppShell({
           <Link to="/dashboard" className="flex shrink-0 items-center">
             <Logo size={34} />
           </Link>
-<a
-  href="/arcade/"
+<Link
+  to="/arcade"
   title="Secret Arcade"
   aria-label="Open Secret Arcade"
   className="ml-2 rounded-full p-2 text-sm opacity-40 transition-all hover:scale-125 hover:opacity-100"
 >
   🎮
-</a>
+</Link>
 
 
           <nav className="hidden flex-1 items-center justify-center gap-0.5 xl:flex">

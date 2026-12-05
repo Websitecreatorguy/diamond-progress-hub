@@ -1,6 +1,6 @@
 import { Link, useRouterState } from "@tanstack/react-router";
 import { useEffect, useState, type ReactNode } from "react";
-import { Menu, Search, X } from "lucide-react";
+import { Gamepad2, Menu, Search, X } from "lucide-react";
 import { Logo, LOGO_URL } from "@/components/logo";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
@@ -190,7 +190,17 @@ export function MarketingLayout({ children }: { children: ReactNode }) {
         </div>
         <div className="border-t border-white/10">
           <div className="mx-auto flex max-w-6xl flex-col items-start justify-between gap-2 px-4 py-5 text-xs opacity-70 sm:flex-row sm:items-center sm:px-6">
-            <p>© {new Date().getFullYear()} Diamond Development. All rights reserved.</p>
+            <div className="flex items-center gap-3">
+              <p>© {new Date().getFullYear()} Diamond Development. All rights reserved.</p>
+              <Link
+                to="/arcade"
+                aria-label="Open Diamond Arcade"
+                title="Diamond Arcade"
+                className="rounded-md p-1 opacity-40 transition-opacity hover:opacity-100"
+              >
+                <Gamepad2 className="size-4" />
+              </Link>
+            </div>
             <p>Built for players who put in the work.</p>
           </div>
         </div>
